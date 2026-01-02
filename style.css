@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Varela+Round&display=swap');
+body{
+    background-color: antiquewhite;
+      background-color: #1a1a1a;
+       
+       
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    font-family: 'Ubuntu', sans-serif;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    height: 65px;
+    background-color: #1a1a1a;
+    background-color: black;
+    align-items: center;
+    color: white;
+
+
+}
+nav ul li{
+    margin: 0 12px;
+    cursor: pointer;
+}
+.brand img{
+    height: 65px;
+    
+}
+.brand{
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem; 
+}
+.container{
+    min-height: 72vh;
+    background-color: #121212;
+    font-family: varela round, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 23px auto;
+    width: 70%;
+    border-radius: 12px;
+    padding: 34px;
+    background-image: url(background.jpg);
+    background-size: cover;
+}
+.bottom{
+    position: sticky;
+    height: 130px;
+    background-color: #1a1a1a;
+    background-color: black;
+    bottom: 0;
+    display: flex;
+}
+#progressbar{
+    width: 80vw;
+    margin: 10px auto;
+    display: block;
+    accent-color: white;
+    cursor: pointer;
+}
+.bottom{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.icons{
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.controls-container{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.play-button{
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.songItem{
+    display: flex;
+    align-items: center;
+    width: 30%;
+    margin: 16px 0;
+    gap: 10px;
+    background-color: #1a1a1a;
+    padding: 6px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.songItem img{
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+}
+.songlistplay{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    white-space: nowrap;
+}
+.duration{
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+.songInfo{
+    margin-top: -15px;
+    margin-left: -80px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 0.95rem;
+    font-family: varela round, sans-serif;
+}
+.songInfo img{
+    height: 50px;
+    width: 50px;
+    margin-bottom: 20px;
+}
+.gif{
+    opacity: 0;
+    transition: ease-in 0.5s;
+
+}
+/* changes by ChatGPT */
+.songItem {
+    display: grid;
+    grid-template-columns: 40px 1fr 60px 40px; /* image | name | duration | play button */
+    align-items: center;
+    width: 40%; 
+    margin: 12px 0;
+    background-color: #1a1a1a;
+    padding: 8px 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    gap: 10px;
+}
+
+.songItem img {
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+}
+
+.songItem span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.songlistplay {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.duration {
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+    min-width: 40px;
+    text-align: right;
+}
+
+
